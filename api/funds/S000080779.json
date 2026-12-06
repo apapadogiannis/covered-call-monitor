@@ -10,7 +10,7 @@
  "fund": {
   "id": "S000080779",
   "name": "Amplify COWS Covered Call ETF",
-  "ticker": null,
+  "ticker": "HCOW",
   "file": "funds/S000080779.json",
   "role": "fund",
   "name_type": "Covered call",

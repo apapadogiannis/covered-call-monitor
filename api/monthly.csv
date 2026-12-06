@@ -107,24 +107,24 @@ S000088399,TLTP,Amplify Bloomberg U.S. Treasury 12% Premium Income ETF,2025-06,2
 S000088399,TLTP,Amplify Bloomberg U.S. Treasury 12% Premium Income ETF,2025-07,-0.53,1566182.0,not determined
 S000088399,TLTP,Amplify Bloomberg U.S. Treasury 12% Premium Income ETF,2025-08,0.12,0.0,not determined
 S000088399,TLTP,Amplify Bloomberg U.S. Treasury 12% Premium Income ETF,2025-09,2.74,-903840.0,not determined
-S000080779,,Amplify COWS Covered Call ETF,2025-01,,1554339.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-02,-2.57,0.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-03,-2.33,715824.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-04,-7.41,0.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-05,1.12,1989435.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-06,5.12,-252.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-07,2.51,0.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-08,5.36,-715308.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-09,0.24,1468272.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-10,-0.18,0.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-11,3.14,-711387.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2025-12,0.55,734481.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2026-01,1.3,729006.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2026-02,1.83,719760.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2026-03,-4.64,689280.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2026-04,4.62,0.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2026-05,1.94,1435926.0,as filed
-S000080779,,Amplify COWS Covered Call ETF,2026-06,-0.94,5112.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-01,,1554339.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-02,-2.57,0.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-03,-2.33,715824.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-04,-7.41,0.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-05,1.12,1989435.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-06,5.12,-252.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-07,2.51,0.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-08,5.36,-715308.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-09,0.24,1468272.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-10,-0.18,0.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-11,3.14,-711387.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2025-12,0.55,734481.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2026-01,1.3,729006.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2026-02,1.83,719760.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2026-03,-4.64,689280.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2026-04,4.62,0.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2026-05,1.94,1435926.0,as filed
+S000080779,HCOW,Amplify COWS Covered Call ETF,2026-06,-0.94,5112.0,as filed
 S000077267,,Amplify Energy & Natural Resources Covered Call ETF,2026-01,,0.0,not determined
 S000077267,,Amplify Energy & Natural Resources Covered Call ETF,2026-02,8.24,0.0,not determined
 S000077267,,Amplify Energy & Natural Resources Covered Call ETF,2026-03,11.32,5262227.5,not determined

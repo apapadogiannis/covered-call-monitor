@@ -40,7 +40,7 @@
   },
   {
    "id": "S000080779",
-   "ticker": null,
+   "ticker": "HCOW",
    "name": "Amplify COWS Covered Call ETF",
    "role": "fund",
    "still_reporting": true,
