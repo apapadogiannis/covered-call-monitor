@@ -1,0 +1,18 @@
+name: conventions
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  conventions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: House rules (no em dashes, no employer, safe links, Zenodo label, my name only, no tool trailers)
+        run: python3 .github/conventions_lint.py "${{ github.event.before }}"
